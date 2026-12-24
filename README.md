@@ -2,8 +2,8 @@
 
 A first-person game about starting your own online shop. For Windows.
 
-**[Download the game](https://github.com/michael82626/add-to-cart/releases/latest/download/Add-to-Cart.zip)**
+**[Download the game](https://github.com/michael82626/add-to-cart/releases/latest/download/Add-to-Cart.exe)**
 
-1. Open the zip and double-click **Add to Cart**.
+1. Double-click the file you downloaded.
 2. If Windows shows a blue warning, click **More info**, then **Run anyway**. The game is not signed, so Windows does not know it yet.
 3. The game installs itself, adds a desktop icon and opens.
